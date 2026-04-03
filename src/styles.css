@@ -1,1 +1,88 @@
-/* You can add global styles to this file, and also import other style files */
+/* ============================================================
+   Review Slider — styles.css
+   Global tokens, resets, fonts
+   Theme: Vibrant Electric — teal + coral + yellow on white
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+/* ── Design Tokens ──────────────────────────────────────── */
+
+:root {
+  --font-display: 'Plus Jakarta Sans', sans-serif;
+  --font-body:    'DM Sans', sans-serif;
+
+  /* Base */
+  --clr-bg:           #f0f4f8;
+  --clr-card:         #ffffff;
+  --clr-border:       #e4eaf0;
+  --clr-reviewer-bg:  #f8fafc;
+
+  /* Teal */
+  --clr-teal:         #00bcb4;
+  --clr-teal-dark:    #007b76;
+  --clr-teal-light:   #e0f7f6;
+  --clr-teal-border:  #b2ecea;
+
+  /* Coral */
+  --clr-coral:        #ff6b6b;
+
+  /* Yellow */
+  --clr-yellow:       #ffd166;
+  --clr-yellow-dark:  #e09b00;
+
+  /* Text */
+  --clr-text-primary:   #0d1b2a;
+  --clr-text-secondary: #334155;
+  --clr-text-muted:     #6b7f96;
+}
+
+/* ── Resets ─────────────────────────────────────────────── */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--clr-bg);
+  color: var(--clr-text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font-family: var(--font-body);
+}
+
+:focus-visible {
+  outline: 2.5px solid var(--clr-teal);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+::selection {
+  background: var(--clr-teal-light);
+  color: var(--clr-teal-dark);
+}
+
+app-root {
+  display: block;
+  min-height: 100vh;
+}

@@ -1,0 +1,68 @@
+{
+  "reviews": [
+    {
+      "id": 1,
+      "name": "Ravi Kumar",
+      "job": "Frontend Developer",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg",
+      "text": "This platform is incredibly intuitive and well-structured. Highly recommended for beginners.",
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "name": "Priya Sharma",
+      "job": "UI/UX Designer",
+      "image": "https://randomuser.me/api/portraits/women/21.jpg",
+      "text": "Clean design and smooth user experience. I loved every bit of working with this app.",
+      "rating": 4
+    },
+    {
+      "id": 3,
+      "name": "Arjun Mehta",
+      "job": "Full Stack Developer",
+      "image": "https://randomuser.me/api/portraits/men/32.jpg",
+      "text": "Angular Signals made state management so clean. This project helped me understand it deeply.",
+      "rating": 5
+    },
+    {
+      "id": 4,
+      "name": "Sneha Reddy",
+      "job": "React Developer",
+      "image": "https://randomuser.me/api/portraits/women/44.jpg",
+      "text": "Very beginner friendly. The code structure is easy to follow and well documented.",
+      "rating": 4
+    },
+    {
+      "id": 5,
+      "name": "Vikram Nair",
+      "job": "Backend Engineer",
+      "image": "https://randomuser.me/api/portraits/men/55.jpg",
+      "text": "Solid foundation for any Angular project. The API integration is seamless and reliable.",
+      "rating": 3
+    },
+    {
+      "id": 6,
+      "name": "Ananya Iyer",
+      "job": "Software Tester",
+      "image": "https://randomuser.me/api/portraits/women/63.jpg",
+      "text": "Testing this app was a pleasure. Everything works as expected with no major bugs.",
+      "rating": 5
+    },
+    {
+      "id": 7,
+      "name": "Karan Patel",
+      "job": "DevOps Engineer",
+      "image": "https://randomuser.me/api/portraits/men/76.jpg",
+      "text": "Great project setup and deployment friendly. Would love to see Docker support added.",
+      "rating": 4
+    },
+    {
+      "id": 8,
+      "name": "Divya Menon",
+      "job": "Angular Developer",
+      "image": "https://randomuser.me/api/portraits/women/85.jpg",
+      "text": "The use of signals and toSignal is modern and efficient. Exactly how Angular 17+ should be written.",
+      "rating": 5
+    }
+  ]
+}
